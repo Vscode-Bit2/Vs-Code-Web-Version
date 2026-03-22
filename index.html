@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Real VS Code + Web OS + Gemini</title>
+  <link rel="stylesheet" href="node_modules/xterm/css/xterm.css" />
+  <style>
+    body { margin: 0; display: flex; flex-direction: column; height: 100vh; background: #1e1e1e; color: white; font-family: sans-serif; }
+    #ai-bar { padding: 10px; background: #252526; border-bottom: 1px solid #3c3c3c; display: flex; gap: 10px; }
+    input, button { background: #3c3c3c; border: 1px solid #555; color: white; padding: 5px; border-radius: 3px; }
+    button { background: #0e639c; cursor: pointer; }
+    #vscode-container { flex: 1; position: relative; }
+    #terminal-container { height: 250px; border-top: 1px solid #3c3c3c; padding: 5px; background: #000; }
+  </style>
+</head>
+<body>
+  <div id="ai-bar">
+    <strong>Gemini Web OS</strong>
+    <input type="password" id="api-key" placeholder="Gemini API Key">
+    <button onclick="askAI()">Ask Gemini to Code</button>
+  </div>
+  
+  <div id="vscode-container"></div>
+  <div id="terminal-container"></div>
+
+  <script type="module" src="/main.js"></script>
+</body>
+</html>
